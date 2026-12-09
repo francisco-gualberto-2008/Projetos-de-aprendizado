@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!--versão -->
+<html lang="pt-br"> <!--linguagem -->
+
+<head>
+    <meta charset="UTF-8"> <!--caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--tamanho da tela -->
+    <title>GTA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <p class="nome">Lucia</p>
+    <img class="personagem" src="img/lucia.png">
+
+    <div class="textos">
+
+        <p class="ssp">Selecione seu personagem</p>
+        <h1>Não é só <br> um jogo</h1>
+        <p>Escolha uma lenda de dev city <br> ou tire uma selfe e se torne uma</p>
+    </div>
+
+    <div class="menu">
+
+
+        <img onclick="escolherPersonagem('Lucia', 'img/lucia.png', '#ff3cad')" class="avatar" src="img/lucia.png">
+
+        <img onclick="escolherPersonagem('Jason', 'img/jason.png', '#00b2c9')" class="avatar" src="img/jason.png">
+
+        <img onclick="escolherPersonagem('CJ', 'img/cj.png', '#7ed37e')" class="avatar" src="img/cj.png">
+
+        <label class="selfe">
+        📸
+        <input type="file" accept="image/*" hidden onchange="ler_foto(this)" >
+        
+
+        </label>
+
+    </div>
+
+</body>
+    <script src="https://js.puter.com/v2/"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
